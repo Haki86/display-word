@@ -1,0 +1,33 @@
+.inline{
+display: inline;
+width: 100px;
+height: 100px;
+padding: 5px;
+background-color: blue;
+border: 2px solid black;
+margin: 2px;
+}
+.block{
+display: block;
+width: 100px;
+height: 100px;
+padding: 5px;
+margin: 2px;
+background-color: blue;
+border: 2px solid black;
+}
+.inline-block{
+display: inline-block;
+width: 100px;
+height: 100px;
+padding: 5px;
+background-color: blue;
+border: 2px solid black;
+margin: 2px;
+}
+.display{
+    background-image: url(./index.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
